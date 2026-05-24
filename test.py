@@ -1,0 +1,5 @@
+full_name= input('Enter your name: ')
+print(f"Hello {full_name}, welcome to Codexical!")
+print(f"Your name has {len(full_name)} characters.")
+print(f"your name is{full_name.upper()}")
+print(f"your name is{full_name.lower()}")
